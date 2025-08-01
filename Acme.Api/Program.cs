@@ -24,7 +24,7 @@ var v2Group = app.MapGroup("~/v2")
     .RequireAuthorization(); // default policy, requires newer clients
 
 v2Group.MapGet("weatherforecast", WeatherEndpoints.GetWeatherForecast)
-    .WithName("GetWeatherForecast");
+    .WithName("GetWeatherForecastV2");
 
 var defaultGroup = app.MapGroup("~/")
     .WithTags("default")
