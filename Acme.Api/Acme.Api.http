@@ -1,0 +1,14 @@
+@Api_HostAddress = https://localhost:5001
+@accessToken = eyJhbGciOiJIUzI1NiIsInR5cCI6ImF0XHUwMDJCand0Iiwia2lkIjoiNUU5NjIyREI3QUVFQ0JFQUY0NzVFMDYwM0I5NTdBODcifQ.eyJpc3MiOiJodHRwczovL2xvY2FsaG9zdDo1MDAwIiwibmJmIjoxNzU0Mjk4NzA3LCJpYXQiOjE3NTQyOTg3MDcsImV4cCI6MTc1NDMwMjMwNywiYXVkIjoiYXBpLndlYXRoZXIiLCJzY29wZSI6WyJhcGkud2VhdGhlciJdLCJjbGllbnRfaWQiOiJtMm0uY2xpZW50IiwianRpIjoiNTIxRjM1NEVCOEE5NDFDRUI5ODFGQUJGQ0E1ODJEOTEifQ.t4slj43RP2o84Wtbmuifo0qtZwPg-DzeHJ0LTCHmXbQ
+
+### Request to get weather forecast, allowing HS256 or RS256
+
+GET {{Api_HostAddress}}/weatherforecast/
+Accept: application/json
+Authorization: Bearer {{accessToken}}
+
+### Request to get weather forecast, allowing RS256
+
+GET {{Api_HostAddress}}/v2/weatherforecast/
+Accept: application/json
+Authorization: Bearer {{accessToken}}
